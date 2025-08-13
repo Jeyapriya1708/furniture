@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="nav">
+        <div class="nav-name">
+            <img src="logo.png" alt=""> 
+        </div>
+        <div class="nav-content hide">
+            <ul>
+                <li><a href="./index.html">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#pages">PAGES</a></li>
+                <li><a href="#megamenu">MEGA MENU</a></li>
+                <li><a href="#products">PRODUCTS</a></li>
+                 <li><a href="./contact.html">CONTACT US</a></li> 
+            </ul>
+        </div>
+      
+        <div class="nav-btn"> 
+               <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+    <br>
+
+    <form  class="form" id="myform">
+        <div class="Myform">
+            <h3>Enter the Details</h3>
+                <div class="input-container">
+                    <label for="name"> Name *</label>
+                    <input type="text" id="name" name="name">
+                </div>
+              
+
+                <div class="input-container">
+                    <label for="email">Email *</label>
+                    <input type="text" id="email" name="email">
+                </div>
+
+                <div class="input-container">
+                   <label for="password">Password *</label>
+                    <input type="password" id="password" name="password">
+                </div>
+
+                  <div class="input-container">
+                   <label for="password">Confirm Password *</label>
+                    <input type="password" id="pwd" name="password">
+                </div>
+                
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+             <p id="message"></p>
+            </div>
+        </div>
+    </form>
+
+    <script src="./script.js"></script>
+</body>
+</html>

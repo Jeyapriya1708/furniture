@@ -1,0 +1,538 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="nav">
+        <div class="nav-name">
+            <img src="logo.png" alt=""> 
+        </div>
+        <div class="nav-content hide">
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#pages">PAGES</a></li>
+                <li><a href="#megamenu">MEGA MENU</a></li>
+                <li><a href="#products">PRODUCTS</a></li>
+                 <li><a href="./contact.html">CONTACT US</a></li> 
+            </ul>
+        </div>
+        <div class="nav-cart" onclick="showCart()">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span id="cart-count">0</span>
+        </div>
+        <div id="cart-popup">
+            <h3>Your Cart</h3>
+            <ul id="cart-items"></ul>
+            <h5 id="cart-total">Total:$0.00</h5>
+            <button onclick="closeCart()">Close</button>
+        </div> 
+        <div class="nav-btn"> 
+               <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+    <br>
+
+   <!-- Offer  -->
+    <div class="offer">
+        <p> <i class="fa-solid fa-rotate-left"></i> 30-Days Return </p>
+        <p>|</p>
+        <p> <i class="fa-solid fa-truck"></i> Fast Delivery </p>
+        <p>|</p>
+        <p> <i class="fa-regular fa-clock"></i> 24/7 Customer Support </p>
+    </div>
+    <br><br>
+    <!-- home -->
+     <div class="homepage" id="Home">
+        <div class="home1">  
+              <h2>Modern sofa</h2>
+              <h3>By defatch furniturehouse</h3>
+              <p>Show More</p>
+         </div>
+    </div>
+    <br><br>
+
+    <!-- details -->
+     <div class="details">
+            <div class="icon icon1">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <h3>product list</h3>
+                <p>We provide the best quality of products to you. We are always here to.</p>
+            </div>
+            <div class="icon icon2">
+                <i class="fa-solid fa-truck"></i>
+                <h3>home delivery</h3>
+                <p>We provide the best quality of products to you. We are always here to.</p>
+            </div>
+            <div class="icon icon3">
+                 <i class="fa-solid fa-cart-shopping"></i>
+                 <h3>easy shopping</h3>
+                 <p>We provide the best quality of products to you. We are always here to.</p>
+            </div>
+            <div class="icon icon4">
+                <i class="fa-solid fa-table-columns"></i>
+                <h3>product catalog</h3>
+                <p>We provide the best quality of products to you. We are always here to.</p>
+            </div>
+     </div>
+     <br><br>
+
+     <!-- new -->
+    <div class="new" id="about">
+        <div class="left">
+            <div class="left-blur">
+                <div class="left-content">
+                    <h3>NEW YEAR SALES</h3>
+                        <h4></h4>
+                    <p>NOW IN STORES</p>
+                </div>
+            </div>
+            
+        </div>
+        <div class="center"></div>
+        <div class="right">
+            <div class="right-blur">
+                <div class="right-content">
+                    <h3>NEW ARRIVELS</h3><br>
+                    <h4></h4>
+                    <P>NOW IN STORIES</P>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br><br>
+
+    <!-- products -->
+     <div class="products" id="products">
+        <h2>FEATURED PRODUCTS</h2>
+        <h4></h4>
+        <p>know more about our latest collection</p>
+        <div class="image">
+            <div class="sofa" >
+            <div class="product-img img1">
+                <div class="content">
+                <div class="icons">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-left-right"></i>
+                    <i class="fa-solid fa-expand"></i>
+                </div>    
+                    <p>BACCARAT</p>
+                      <div class="star">
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i> 
+                    </div>
+                    <h5>$125.00</h5>
+                </div>
+            </div>
+            <p class="cart-item">Colorful Sofa</p>
+            <button type="button" onclick="addToCart('Colorful sofa',125)">Add to Cart</button>
+            </div>
+
+            <div class="dinning">
+            <div class="product-img img2">
+                  <div class="content">
+                <div class="icons">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-left-right"></i>
+                    <i class="fa-solid fa-expand"></i>
+                </div>    
+                    <p>BACCARAT</p>
+                      <div class="star">
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i> 
+                    </div>
+                    <h5>$125.00</h5>
+                </div>
+            </div>
+              <p>dinning table</p>
+            <button type="button" onclick="addToCart('Dining Table', 125)">Add to Cart</button>
+            </div>
+
+            <div class="sofa2">
+            <div class="product-img img3">
+                  <div class="content">
+                <div class="icons">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-left-right"></i>
+                    <i class="fa-solid fa-expand"></i>
+                </div>    
+                    <p>BACCARAT</p>
+                    <div class="star">
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i> 
+                    </div>
+                    <h5>$125.00</h5>
+                </div>
+            </div>
+              <p>wow sofa collection</p>
+            <button type="button">Add to Cart</button>
+            </div>
+        
+            <div class="bed">
+              <div class="product-img img4">
+                  <div class="content">
+                <div class="icons">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-left-right"></i>
+                    <i class="fa-solid fa-expand"></i>
+                </div>    
+                    <p>BACCARAT</p>
+                      <div class="star">
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i> 
+                    </div>
+                    <h5>$125.00</h5>
+                </div>
+              </div>
+               <p>bed room collection</p>
+               <button type="button" onclick="addToCart('Bedroom Collection', 125)">Add to Cart</button>
+              </div>
+        </div>
+   </div>
+   <br><br>
+
+   <!-- feature -->
+    <div class="feature" id="megamenu">
+        <h3>our featured categories</h3><br>
+        <h4></h4><br>
+        <p>make easy shop with our categories</p><br>
+        <div class="shop">
+           <div class="feature1">
+           <div class="feature-img fimg1">
+              <div class="shop1">
+                   <i class="fa-regular fa-heart"></i>
+                  <h3>11 ITEMS</h3>
+                  <button type="button">SHOP NOW</button>
+              </div>
+           </div>
+            <h3>CHAIRS & SOFAS</h3>
+           </div> 
+
+           <div class="feature2">
+           <div class="feature-img fimg2">
+               <div class="shop1">
+                   <i class="fa-regular fa-heart"></i>
+                  <h3>11 ITEMS</h3>
+                  <button type="button">SHOP NOW</button>
+              </div>
+            </div>
+             <h3>OUTSIDE FURNITURES</h3>
+           </div>
+
+          <div class="feature3"> 
+          <div class="feature-img fimg3">
+             <div class="shop1">
+                   <i class="fa-regular fa-heart"></i>
+                  <h3>11 ITEMS</h3>
+                  <button type="button">SHOP NOW</button>
+              </div>
+           </div>
+            <h3>BED & OFFICE FURNITURES</h3>
+          </div>
+
+          <div class="feature4">
+           <div class="feature-img fimg4">
+             <div class="shop1">
+                  <i class="fa-regular fa-heart"></i>
+                  <h3>11 ITEMS</h3>
+                  <button type="button">SHOP NOW</button>
+              </div>
+           </div>
+             <h3>DINNING TABLE</h3>
+           </div>
+        </div>
+    </div>
+    <br><br><br>
+
+    <!-- house -->
+    <div class="house" id="pages">
+        <h3>THIS IS FURNITURE HOUSE</h3><br>
+        <h4></h4><br>
+        <p>SHOP OVER OUR BEST BRANDS</p><br><br><br>
+        <div class="container">
+            <div class="collection1">
+            <div class="container-img brand1">
+                <div class="content1">
+                <div class="icons1">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-left-right"></i>
+                    <i class="fa-solid fa-expand"></i>
+                </div>    
+                    <p>BACCARAT</p>
+                      <div class="star">
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i> 
+                    </div>
+                    <h5>$455.00</h5>
+                </div>
+            </div>
+            <p>Colorful Sofa</p>
+            <button type="button" onclick="addToCart('Colorful Sofa (Large)', 455)">Add to Cart</button> <br><br>
+            </div>
+
+            <div class="collection2">
+            <div class="container-img brand2">
+                 <div class="content1">
+                <div class="icons1">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-left-right"></i>
+                    <i class="fa-solid fa-expand"></i>
+                </div>    
+                    <p>BACCARAT</p>
+                      <div class="star">
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i> 
+                    </div>
+                    <h5>$830.00</h5>
+                </div>
+            </div>
+            <p>Dinning Table</p>
+            <button type="button" onclick="addToCart('Dining Table (Large)', 830)">Add to Cart</button> <br><br>
+            </div>
+
+           <div class="collection3">
+            <div class="container-img brand3">
+                 <div class="content1">
+                <div class="icons1">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-left-right"></i>
+                    <i class="fa-solid fa-expand"></i>
+                </div>    
+                    <p>BACCARAT</p>
+                      <div class="star">
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i> 
+                    </div>
+                    <h5>$525.00</h5>
+                </div>
+            </div>
+             <p>Wow Sofa Collection</p>
+            <button type="button" onclick="addToCart('Wow Sofa Collection (Large)', 525)">Add to Cart</button>
+            </div>
+        </div>
+        <br><br>
+
+        <div class="container2">
+                <div class="collection4">
+            <div class="container2-img brand4">
+                <div class="content2">
+                <div class="icons2">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-left-right"></i>
+                    <i class="fa-solid fa-expand"></i>
+                </div>    
+                    <p>BACCARAT</p>
+                      <div class="star">
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i> 
+                    </div>
+                    <h5>$455.00</h5>
+                </div>
+            </div>
+            <p>bed collection</p>
+            <button type="button" onclick="addToCart('Bed Collection A', 455)">Add to Cart</button> <br><br>
+            </div>
+
+                 <div class="collection5">
+            <div class="container2-img brand5">
+                <div class="content2">
+                <div class="icons2">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-left-right"></i>
+                    <i class="fa-solid fa-expand"></i>
+                </div>    
+                    <p>BACCARAT</p>
+                      <div class="star">
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i> 
+                    </div>
+                    <h5>$455.00</h5>
+                </div>
+            </div>
+            <p>bed collection</p>
+            <button type="button" onclick="addToCart('Bed Collection B', 455)">Add to Cart</button> <br><br>
+            </div>
+           
+
+                 <div class="collection6">
+            <div class="container2-img brand6">
+                <div class="content2">
+                <div class="icons2">
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-left-right"></i>
+                    <i class="fa-solid fa-expand"></i>
+                </div>    
+                    <p>BACCARAT</p>
+                      <div class="star">
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i>
+                       <i class="far fa-star"></i> 
+                    </div>
+                    <h5>$455.00</h5>
+                </div>
+            </div>
+            <p>bed collection</p>
+            <button type="button" onclick="addToCart('Bed Collection C', 455)">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+    <br><br>
+
+
+    <!-- customer -->
+     <div class="customer">
+        <h3>SOME WORDS FROM OUR CUSTOMER</h3>
+        <h4></h4>
+        <p>WE SATISFIED MORE THAN 700 CUSTOMERS</p>
+        <div class="customer1">
+            <div class="cus cus1"></div>
+            <div class="cus cus2"></div>
+            <div class="cus cus3"></div>
+            <div class="cus cus4"></div>
+            <div class="cus cus5"></div>
+        </div><br><br>
+        <div class="info">
+            <h3>DWAYNE JOSHAN</h3>
+            <P>HAPPY CUSTOMERS</P>
+            <P>“ FurnitureHouse is really excellent site for furnitures. I am very happy with the FurnitureHouse products and dedicated services from them.
+                 FurnitureHouse is really excellent site for furnitures. ”</P>
+        </div>
+     </div>
+
+    <!-- brand -->
+     <div class="brand">
+        <h3>OUR BRANDS</h3>
+        <h4></h4>
+        <p>CHOOSE BEST WITH OUR FAVOURITE BRANDS</p>
+        <div class="best">
+            <div class="beat1">
+                <img src="./brand1.png" alt="">
+            </div>
+            <div class="best2">
+                <img src="./brand2.png" alt="">
+            </div>
+            <div class="best3">
+                <img src="./brand3.png" alt="">
+            </div>
+            <div class="best4">
+                <img src="./brand4.png" alt="">
+            </div>
+            <div class="best5">
+                <img src="./brand5.png" alt="">
+            </div>
+        </div>
+     </div>
+
+     <!-- contact -->
+      <div class="contact" id="contactus">
+          <div class="contact1">
+             <div class="contact2">
+                <div class="head info1">
+                  <i class="fa-solid fa-truck"></i>
+                    <div class="heading">
+                      <p>free shipping</p>
+                      <h2>international</h2>
+                    </div>
+                </div>
+                <div class="head info2">
+                  <i class="fa-regular fa-clock"></i>
+                    <div class="heading1">
+                       <p>24 hours helpline</p>
+                       <h2>123456789</h2>
+                    </div>
+                </div>
+                <div class="head info3">
+                  <i class="fa-solid fa-bag-shopping"></i>
+                    <div class="heading2">
+                      <p>see our</p>
+                      <h2>latest offers</h2>
+                    </div>
+                </div>
+             </div>
+               <hr>
+           
+
+           <div class="news">
+              <div class="news1 about-1">
+                  <h3>About furniturehouse</h3><br>
+                  <p>We provide the best Quality of products to you.We are always here to help our lovely customers.</p><br>
+                   <i class="fa-brands fa-facebook"></i>
+                   <i class="fa-brands fa-square-twitter"></i>
+                   <i class="fa-brands fa-square-linkedin"></i>
+                   <i class="fa-solid fa-globe"></i>
+                   <i class="fa-regular fa-g"></i>
+              </div>
+              <div class="news1 information">
+                   <h3>INFORMATION</h3>
+                   <ul>
+                      <li><a href="">About us</a></li>
+                      <li><a href="">Services</a></li>
+                      <li><a href="">Blogs</a></li>
+                      <li><a href="">Careers</a></li>
+                      <li><a href="">Top Brands</a></li>
+                   </ul>
+              </div>
+              <div class="news1 top">
+                   <h3>TOP BRANDS</h3>
+                   <ul>
+                    <li><a href="">Benicia Bed</a></li>
+                    <li><a href="">Foundry</a></li>
+                    <li><a href="">BorkHolder</a></li>
+                    <li><a href="">Burton james</a></li>
+                    <li><a href="">Copeland</a></li>
+                   </ul>
+              </div>
+              <div class="news1 subscribe" id="myFrom">
+                   <h3>subscribe to our latest news</h3>
+                   <input type="email" class="email" id="email" placeholder="Email address">
+                   <button type="submit" class="submit-btn">SUBSCRIBE</button>
+              </div> 
+                <p id="message"></p>          
+            </div>   
+         </div>
+          
+      </div>
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+ </html>  
